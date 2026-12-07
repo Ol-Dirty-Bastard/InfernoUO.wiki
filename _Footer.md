@@ -1,0 +1,1 @@
+[UO Inferno](https://playuo.ru) · [Скачать клиент](https://playuo.ru/play/) · [Релизы](https://github.com/Ol-Dirty-Bastard/InfernoUO/releases/latest)
