@@ -1,6 +1,8 @@
 ### InfernoUO
 - [Главная](Home)
 - [Голосовая связь — Windows](Voice-chat)
+- [Групповые каналы и клавиши](Voice-party)
+- [Обновление 2026.12.08-r2](Update-2026.12.08-r2)
 - [Обновление 8 декабря 2026](Update-2026.12.08)
 - [Установка — Windows](Installation-Windows)
 - [Установка — macOS](Installation-macOS)
